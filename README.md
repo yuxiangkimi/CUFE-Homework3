@@ -69,12 +69,12 @@ python scripts/load_dataset.py          # 清洗 + 分层抽样 -> data/qa_300.c
 3. **回答里混入大量非医学内容**：饮食建议、情绪安抚、"祝您健康"等，容易被误抽成实体。
 
 
-### 3  目录结构
+## 3  目录结构
 
 ```
 zuoye3/
 ├── data/
-│   ├── raw/sample_IM_5000-6000.csv   原始样例（不入库，见第 15 节）
+│   ├── raw/sample_IM_5000-6000.csv   原始样例（不入库）
 │   ├── qa_300.csv                    300 条问答（qa_id, department, title, ask, answer, src_row）
 │   ├── medical_dict_v2.csv           领域词典 560 条（term, type, canonical）
 │   ├── normalization.csv             规范化规则 59 条（alias / drop）
