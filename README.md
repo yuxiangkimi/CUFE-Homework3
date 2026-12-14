@@ -1,5 +1,7 @@
 # CUFE-Homework3
 
+<img width="1567" height="725" alt="image" src="https://github.com/user-attachments/assets/3a2d6fa7-ed6a-484c-b618-942a178bbb7a" />
+
 ## 1. 任务理解
 
 实验要求从医生与病人的真实问答文本出发构建医疗知识图谱，并在此基础上实现自然语言问答。整个系统拆成两个阶段：
